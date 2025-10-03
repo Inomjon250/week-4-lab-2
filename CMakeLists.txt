@@ -3,4 +3,5 @@ project(LESSON_IF)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(LESSON_IF main.cpp)
+add_executable(LESSON_IF main.cpp
+        "loop functions.cpp")
